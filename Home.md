@@ -16,7 +16,7 @@ The user merely enters their desired sequence and ends with a \* to signify the 
 ### **Branched version**
 This version allows the user to modify a respecitve amino acid. The '^' symbol specifies when the branched sequence should start, and the '*' specifies when to end the branched sequence.
 
-Since Ubiquitylation is common, the sequence of the branched chain will start in reverse: So, AAK^AAG\*AA\* sequence consists of three lysienes, with the first lysine having the sequence GAA attached to its sidechain via a isopeptide bond. *vide infra*.[^1]
+Since Ubiquitylation is common, the sequence of the branched chain will start in reverse: So, AAK^AAG\*AA\* sequence consists of three lysienes, with the first lysine having the sequence GAA attached to its sidechain via a isopeptide bond. *vide infra*.[1]
 
 ![Screen Shot 2024-01-06 at 3 04 39 PM](https://github.com/pswanson1/PPM/assets/148256318/84228238-1bf4-4076-9eb0-99b73f44dac3)
 
