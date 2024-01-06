@@ -38,8 +38,6 @@ If reverse is set to false, then the branched sequence will connect to the respe
 
 # I WILL CONTINUE TO UPDATE THIS STUFF SO PLS BE NICE TO ME
 
-## References
-[^1]: https://www.webmo.net/demo/
 
 This code was written by me (peter swanson) and me alone. I did not copy from another source or use any stupid "A.I." program.
 It took me, like a few days and stuff. 
@@ -48,4 +46,5 @@ I have no affiliations to any company/institution. But I am affiliated with my g
 
 **Glory to God. ICXC NIKA**
 
+[^1]: https://www.webmo.net/demo/
 
