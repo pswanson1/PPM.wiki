@@ -25,6 +25,7 @@ If reverse is set to false, then the branched sequence will connect to the respe
 
 ![Screen Shot 2024-01-06 at 3 11 47 PM](https://github.com/pswanson1/PPM/assets/148256318/21cd102f-6761-4ad8-ab3b-5ec045ef2ebd)
 
+Bond lengths are mostly accurate and will be updated accordingly. Data is from[2]
 
 >[!CAUTION]
 >**Issues**
@@ -47,4 +48,5 @@ I have no affiliations to any company/institution. But I am affiliated with my g
 **Glory to God. ICXC NIKA**
 
 [1]: https://www.webmo.net/demo/
+[2]: https://arxiv.org/pdf/0804.2488.pdf
 
