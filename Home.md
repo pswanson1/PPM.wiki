@@ -3,8 +3,8 @@
 *A.D. 2023*
 
 ### PPM.Mk.I.Beta
-
-*β<sub>σ</sub> version contains residues A, G and K only*
+>[!WARNING]
+>*β<sub>σ</sub> version contains residues A, G and K only*
 
 Code for a Python function to generate a Protein Data Base (PDB) file with the added option of Ubiquitylation and side chain modification.
 
@@ -23,9 +23,10 @@ If reverse is set to false, then the branched sequence will connect to the respe
 
 >[!CAUTION]
 >**Issues**
+>* Output is a linear string, hence, some bond angles are not correct
 >* Does not contain hydrogen records (use pyMol or WebMo to add hydrogens)
 >* Atom Index jumps by +1 after branched chain
->* CONECT record stops short of last few residues
+>* CONECT record stops short of last few residues after attaching branched sequence
 >* some bond lengths are not ideal so your vizualizer (VMD, pyMol, etc.) might add some random bonds here and there
 >* Isopeptide bond between Lys and branched C-term. is too short
 >* messy code pls dont hate me
