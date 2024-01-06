@@ -46,5 +46,5 @@ I have no affiliations to any company/institution. But I am affiliated with my g
 
 **Glory to God. ICXC NIKA**
 
-[^1]: https://www.webmo.net/demo/
+[1]: https://www.webmo.net/demo/
 
